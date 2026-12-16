@@ -5,7 +5,7 @@
   <p>
     <a href="https://krishna59-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Live_Portfolio-krishna59--portfolio.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
     <a href="https://www.linkedin.com/in/krishnarasu-d-6860b5301/"><img src="https://img.shields.io/badge/LinkedIn-Krishnarasu_D-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="https://g.dev/krishnarasu-d"><img src="https://img.shields.io/badge/Google_Dev-g.dev%2Fkrishnarasu--d-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Developer Profile" /></a>
+    <a href="https://g.dev/krishnarasu"><img src="https://img.shields.io/badge/Google_Dev-g.dev%2Fkrishnarasu-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Developer Profile" /></a>
     <a href="https://www.credly.com/users/krishnarasu-d"><img src="https://img.shields.io/badge/Credly-AWS_Badges-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly Profile" /></a>
     <a href="mailto:dkrishna5927@gmail.com"><img src="https://img.shields.io/badge/Email-dkrishna5927%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
     <a href="https://www.instagram.com/itz__me_krish.__/"><img src="https://img.shields.io/badge/Instagram-itz____me__krish.____-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
@@ -22,7 +22,7 @@ I am **Krishnarasu D (Krishna)**, a Computer Science and Engineering undergradua
 - 🔭 **Current Focus:** Cross-platform app architecture (Kotlin Multiplatform, Jetpack Compose), real-time cloud systems, and Next.js web platforms
 - 🌱 **Exploring:** Cloud infrastructure (AWS Cloud Practitioner & Solutions Architect tracks) and local LLM inference workflows
 - 💬 **Ask me about:** Android SDK, Kotlin, Jetpack Compose, Next.js, TypeScript, Java OOP & JDBC, Node.js, and Firebase
-- 📫 **Reach out:** [dkrishna5927@gmail.com](mailto:dkrishna5927@gmail.com) | [LinkedIn](https://www.linkedin.com/in/krishnarasu-d-6860b5301/) | [Google Dev](https://g.dev/krishnarasu-d)
+- 📫 **Reach out:** [dkrishna5927@gmail.com](mailto:dkrishna5927@gmail.com) | [LinkedIn](https://www.linkedin.com/in/krishnarasu-d-6860b5301/) | [Google Dev](https://g.dev/krishnarasu)
 
 ---
 
@@ -52,7 +52,7 @@ I am **Krishnarasu D (Krishna)**, a Computer Science and Engineering undergradua
 
 - **B.E. in Computer Science and Engineering** — *Velammal Engineering College, Chennai* (2024 – 2028)
 - **AWS Cloud Quest (Cloud Practitioner & Solutions Architect Tracks)** — Verified via [Credly](https://www.credly.com/users/krishnarasu-d)
-- **Google Developer Profile & Badges** — Verified via [g.dev/krishnarasu-d](https://g.dev/krishnarasu-d)
+- **Google Developer Profile & Badges** — Verified via [g.dev/krishnarasu](https://g.dev/krishnarasu)
 - **NPTEL Certification** — Academic & Technical Coursework
 - **Higher Secondary (HSC)** — *Maths & Computer Science Stream*
 
