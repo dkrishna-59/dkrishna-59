@@ -38,9 +38,8 @@ I am **Krishnarasu D (Krishna)**, a Computer Science and Engineering undergradua
 ### 🛠️ Tech Stack & Tooling
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,java,cpp,python,ts,js,html,css&perline=8" alt="Languages" /><br/>
-  <img src="https://skillicons.dev/icons?i=androidstudio,nextjs,react,nodejs,express,firebase,supabase,mysql,mongodb&perline=9" alt="Frameworks and Databases" /><br/>
-  <img src="https://skillicons.dev/icons?i=aws,git,github,vscode,linux,vercel&perline=6" alt="Tools and Cloud" />
+  <img src="https://skillicons.dev/icons?i=ts,js,html,css,python&perline=5" alt="Languages" /><br/>
+  <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,vercel,git,github,vscode&perline=7" alt="Frameworks and Tools" />
 </div>
 
 ---
