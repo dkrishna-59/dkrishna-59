@@ -30,11 +30,8 @@ I am **Krishnarasu D (Krishna)**, a Computer Science and Engineering undergradua
 
 | Project | Tech Stack | Highlights |
 | :--- | :--- | :--- |
-| **XChat** | `Kotlin` `Jetpack Compose` `Next.js` `Firebase` | Cross-platform real-time messaging suite featuring reactive Material 3 UI, chat lock, archive isolation, and persistent cloud sync. |
-| **XCloud** | `Next.js` `TypeScript` `Kotlin Multiplatform` `Supabase` | Cross-platform cloud storage and file-sharing platform with nested PIN-locked folders, batch ZIP export, and custom media playback. |
 | **Developer Portfolio** | `Next.js` `TypeScript` `Tailwind CSS` `Vercel` | Personal web platform showcasing software projects, automated CI/CD deployment, and a 7-Day 7-UI dynamic theme engine. |
-| **Doctor Appointment System** | `Node.js` `Express` `MongoDB` | Full-stack healthcare scheduling platform managing patient bookings, doctor availability, and RESTful APIs. |
-| **Online Quiz Portal** | `Java` `Swing` `JDBC` `MySQL` | Role-based assessment system emphasizing OOP design, custom exception handling, and relational database transactions. |
+| **Smart Route Discovery** | `Full-Stack` `Routing` `Algorithms` | Collaborative team project focused on intelligent route discovery and path optimization. |
 
 ---
 
