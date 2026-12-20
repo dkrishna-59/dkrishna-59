@@ -30,8 +30,8 @@ I am **Krishnarasu D (Krishna)**, a Computer Science and Engineering undergradua
 
 | Project | Tech Stack | Highlights |
 | :--- | :--- | :--- |
-| **Developer Portfolio** | `Next.js` `TypeScript` `Tailwind CSS` `Vercel` | Personal web platform showcasing software projects, automated CI/CD deployment, and a 7-Day 7-UI dynamic theme engine. |
-| **Smart Route Discovery** | `Full-Stack` `Routing` `Algorithms` | Collaborative team project focused on intelligent route discovery and path optimization. |
+| [**Developer Portfolio**](https://github.com/dkrishna-59/portfolio) | `Next.js` `TypeScript` `Tailwind CSS` `Vercel` | Personal web platform showcasing software projects, automated CI/CD deployment, and a 7-Day 7-UI dynamic theme engine. |
+| [**Smart Route Discovery**](https://github.com/dkrishna-59/smart-route-discovery) | `Full-Stack` `Routing` `Algorithms` | Collaborative team project focused on intelligent route discovery and path optimization. |
 
 ---
 
